@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sarah Gothard — Computer Science Student & Lab Monitor</title>
+    <!-- Custom SVG Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%232E5A44'><path d='M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5'/></svg>">
+    <style>
+        :root {
+            --primary: #2E5A44; /* Sage Green Hexadecimal Color Scheme */
+            --primary-light: #4A8567;
+            --bg: #F4F7F5;
+            --card-bg: #FFFFFF;
+            --text: #2C3E35;
+            --text-muted: #5A6E63;
+            --accent: #E8F0EC;
+            --border: #D1DEC5;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --primary: #5A9E7C;
+                --primary-light: #72B895;
+                --bg: #121A15;
+                --card-bg: #1C2821;
+                --text: #E2ECE5;
+                --text-muted: #A3B8AD;
+                --accent: #26362D;
+                --border: #334A3E;
+            }
+        }
+
+        body {
+            background-color: var(--bg);
+            color: var(--text);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            box-sizing: border-box;
+        }
+
+        .container {
+            background-color: var(--card-bg);
+            width: 100%;
+            max-width: 800px;
+            border-radius: 12px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+            padding: 40px;
+            box-sizing: border-box;
+            border: 1px solid var(--border);
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+            border-bottom: 2px solid var(--accent);
+            padding-bottom: 20px;
+        }
+
+        h1 {
+            color: var(--primary);
+            font-size: 2rem;
+            margin: 0 0 10px 0;
+            letter-spacing: 1px;
+        }
+
+        .subtitle {
+            color: var(--text-muted);
+            font-size: 1.1rem;
+            font-weight: 500;
+            margin: 0;
+        }
+
+        .profile-section {
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+
+        @media (min-width: 768px) {
+            .profile-section {
+                flex-direction: row;
+                align-items: flex-start;
+            }
+        }
+
+        .profile-img {
+            width: 160px;
+            height: 160px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid var(--primary);
+            flex-shrink: 0;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .bio-content {
+            flex: 1;
+        }
+
+        h2 {
+            color: var(--primary);
+            font-size: 1.3rem;
+            margin-top: 25px;
+            margin-bottom: 10px;
+            border-left: 4px solid var(--primary);
+            padding-left: 10px;
+        }
+
+        p {
+            margin: 0 0 15px 0;
+        }
+
+        a {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.2s ease;
+        }
+
+        a:hover {
+            color: var(--primary-light);
+            text-decoration: underline;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        @media (min-width: 600px) {
+            .info-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .card-box {
+            background-color: var(--accent);
+            padding: 15px 20px;
+            border-radius: 8px;
+            border: 1px solid var(--border);
+        }
+
+        .card-box h3 {
+            margin: 0 0 5px 0;
+            color: var(--primary);
+            font-size: 1rem;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            border-top: 1px solid var(--border);
+            padding-top: 15px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Sarah Gothard</h1>
+            <p class="subtitle">Freshman Computer Science Student in Greenville, South Carolina</p>
+        </header>
+
+        <div class="profile-section">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=80" alt="Portrait placeholder representing Sarah Gothard" class="profile-img">
+            <div class="bio-content">
+                <p>Welcome to my personal page! I am a freshman studying computer science with a minor in mathematics at <a href="https://www.bju.edu/" target="_blank">Bob Jones University</a>. Alongside my studies, I work within the Computer Science department as a lab monitor, helping fellow students navigate their programming assignments and lab environments.</p>
+                <p>My academic interests span software development, logical problem-solving, and exploring how technology can be applied creatively and efficiently. I enjoy tackling complex coding challenges and collaborating on group projects.</p>
+            </div>
+        </div>
+
+        <h2>Background & Faith</h2>
+        <p>I am an active member of Gateway Baptist Church in Greenville. My faith plays a central role in my daily life and studies. In my spare time, I love listening to thoughtful podcasts, engaging in deep conversations about life and philosophy, and exploring new music.</p>
+        <p>One of my favorite online resources for sacred music and hymnody can be found at <a href="https://mobilehymns.org/" target="_blank">Mobile Hymns</a>.</p>
+
+        <div class="info-grid">
+            <div class="card-box">
+                <h3>Current Focus</h3>
+                <p>Mastering core data structures, algorithms, and advanced mathematics while serving as a university lab monitor.</p>
+            </div>
+            <div class="card-box">
+                <h3>Get in Touch</h3>
+                <p>You can reach me directly via email at <a href="mailto:sgothard@bju.edu">sgothard@bju.edu</a> for academic inquiries or networking.</p>
+            </div>
+        </div>
+
+        <footer>
+            <p>&copy; 2026 Sarah Gothard. Built with responsive light and dark mode support.</p>
+        </footer>
+    </div>
+</body>
+</html>
