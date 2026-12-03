@@ -3,31 +3,31 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sarah Gothard — Computer Science Student & Lab Monitor</title>
-    <!-- Custom SVG Favicon -->
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%232E5A44'><path d='M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5'/></svg>">
+    <title>Joy DePace — Business Administration & Marketing Student</title>
+    <!-- Custom Ocean Blue SVG Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%231B4965'><path d='M2 16c2.5 0 4-1.5 6.5-1.5S12.5 16 15 16s4-1.5 7-1.5v3c-3 0-4.5 1.5-7 1.5s-4-1.5-6.5-1.5S4.5 19 2 19v-3zm0-6c2.5 0 4-1.5 6.5-1.5S12.5 10 15 10s4-1.5 7-1.5v3c-3 0-4.5 1.5-7 1.5s-4-1.5-6.5-1.5S4.5 13 2 13v-3z'/></svg>">
     <style>
         :root {
-            --primary: #2E5A44; /* Sage Green Hexadecimal Color Scheme */
-            --primary-light: #4A8567;
-            --bg: #F4F7F5;
+            --primary: #1B4965; /* Deep Ocean Blue */
+            --primary-light: #2C7DA0;
+            --bg: #EDF6F9;
             --card-bg: #FFFFFF;
-            --text: #2C3E35;
-            --text-muted: #5A6E63;
-            --accent: #E8F0EC;
-            --border: #D1DEC5;
+            --text: #102A43;
+            --text-muted: #486581;
+            --accent: #E1EFF6;
+            --border: #BCE0FD;
         }
 
         @media (prefers-color-scheme: dark) {
             :root {
-                --primary: #5A9E7C;
-                --primary-light: #72B895;
-                --bg: #121A15;
-                --card-bg: #1C2821;
-                --text: #E2ECE5;
-                --text-muted: #A3B8AD;
-                --accent: #26362D;
-                --border: #334A3E;
+                --primary: #62B6CB;
+                --primary-light: #89C2D9;
+                --bg: #0D1B2A;
+                --card-bg: #1B263B;
+                --text: #E0E1DD;
+                --text-muted: #A9D6E5;
+                --accent: #243B55;
+                --border: #2C4A6E;
             }
         }
 
@@ -48,9 +48,9 @@
         .container {
             background-color: var(--card-bg);
             width: 100%;
-            max-width: 800px;
-            border-radius: 12px;
-            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+            max-width: 820px;
+            border-radius: 14px;
+            box-shadow: 0 10px 30px rgba(27, 73, 101, 0.12);
             padding: 40px;
             box-sizing: border-box;
             border: 1px solid var(--border);
@@ -58,15 +58,15 @@
 
         header {
             text-align: center;
-            margin-bottom: 30px;
+            margin-bottom: 25px;
             border-bottom: 2px solid var(--accent);
             padding-bottom: 20px;
         }
 
         h1 {
             color: var(--primary);
-            font-size: 2rem;
-            margin: 0 0 10px 0;
+            font-size: 2.1rem;
+            margin: 0 0 8px 0;
             letter-spacing: 1px;
         }
 
@@ -77,42 +77,23 @@
             margin: 0;
         }
 
-        .profile-section {
-            display: flex;
-            flex-direction: column;
-            gap: 25px;
-            align-items: center;
-            margin-bottom: 30px;
-        }
-
-        @media (min-width: 768px) {
-            .profile-section {
-                flex-direction: row;
-                align-items: flex-start;
-            }
-        }
-
-        .profile-img {
-            width: 160px;
-            height: 160px;
-            border-radius: 50%;
+        .ocean-banner {
+            width: 100%;
+            height: 220px;
             object-fit: cover;
-            border: 4px solid var(--primary);
-            flex-shrink: 0;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-        }
-
-        .bio-content {
-            flex: 1;
+            border-radius: 10px;
+            margin-bottom: 25px;
+            border: 2px solid var(--border);
+            display: block;
         }
 
         h2 {
             color: var(--primary);
             font-size: 1.3rem;
-            margin-top: 25px;
-            margin-bottom: 10px;
+            margin-top: 28px;
+            margin-bottom: 12px;
             border-left: 4px solid var(--primary);
-            padding-left: 10px;
+            padding-left: 12px;
         }
 
         p {
@@ -131,11 +112,33 @@
             text-decoration: underline;
         }
 
+        .ocean-gallery {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 16px;
+            margin: 25px 0;
+        }
+
+        @media (min-width: 600px) {
+            .ocean-gallery {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .ocean-gallery img {
+            width: 100%;
+            height: 175px;
+            object-fit: cover;
+            border-radius: 10px;
+            border: 1px solid var(--border);
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+        }
+
         .info-grid {
             display: grid;
             grid-template-columns: 1fr;
-            gap: 15px;
-            margin-top: 20px;
+            gap: 16px;
+            margin-top: 25px;
         }
 
         @media (min-width: 600px) {
@@ -146,15 +149,15 @@
 
         .card-box {
             background-color: var(--accent);
-            padding: 15px 20px;
-            border-radius: 8px;
+            padding: 18px 22px;
+            border-radius: 10px;
             border: 1px solid var(--border);
         }
 
         .card-box h3 {
-            margin: 0 0 5px 0;
+            margin: 0 0 6px 0;
             color: var(--primary);
-            font-size: 1rem;
+            font-size: 1.05rem;
         }
 
         footer {
@@ -170,35 +173,39 @@
 <body>
     <div class="container">
         <header>
-            <h1>Sarah Gothard</h1>
-            <p class="subtitle">Freshman Computer Science Student in Greenville, South Carolina</p>
+            <h1>Joy DePace</h1>
+            <p class="subtitle">Sophomore Business Administration & Marketing Major</p>
         </header>
 
-        <div class="profile-section">
-            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=80" alt="Portrait placeholder representing Sarah Gothard" class="profile-img">
-            <div class="bio-content">
-                <p>Welcome to my personal page! I am a freshman studying computer science with a minor in mathematics at <a href="https://www.bju.edu/" target="_blank">Bob Jones University</a>. Alongside my studies, I work within the Computer Science department as a lab monitor, helping fellow students navigate their programming assignments and lab environments.</p>
-                <p>My academic interests span software development, logical problem-solving, and exploring how technology can be applied creatively and efficiently. I enjoy tackling complex coding challenges and collaborating on group projects.</p>
-            </div>
-        </div>
+        <!-- Wide Ocean Hero Image -->
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1000&q=80" alt="Calm blue ocean waves washing onto a sandy shore" class="ocean-banner">
+
+        <p>Welcome to my personal page! I am a sophomore studying Business Administration with a specialized focus in Marketing at <a href="https://www.bju.edu/" target="_blank">Bob Jones University</a> in Greenville, South Carolina. I am passionate about understanding consumer behavior, creative brand strategy, and effective communication.</p>
+        <p>Alongside my coursework, I enjoy exploring how modern digital campaigns and market research drive meaningful connections between organizations and their audiences.</p>
 
         <h2>Background & Faith</h2>
-        <p>I am an active member of Gateway Baptist Church in Greenville. My faith plays a central role in my daily life and studies. In my spare time, I love listening to thoughtful podcasts, engaging in deep conversations about life and philosophy, and exploring new music.</p>
-        <p>One of my favorite online resources for sacred music and hymnody can be found at <a href="https://mobilehymns.org/" target="_blank">Mobile Hymns</a>.</p>
+        <p>My faith plays a foundational and vital role in my everyday life, guiding my decisions, studies, and interactions with others. I am an active member of <a href="https://morningside.org/" target="_blank">Morningside Baptist Church</a> here in Greenville, South Carolina.</p>
+        <p>In my free time, I love spending time near the coast, studying design trends, reading about entrepreneurship, and exploring sacred music and hymnody through resources like <a href="https://mobilehymns.org/" target="_blank">Mobile Hymns</a>.</p>
+
+        <!-- Two-Column Ocean Photo Gallery -->
+        <div class="ocean-gallery">
+            <img src="https://images.unsplash.com/photo-1505118380757-91f5f5632de0?auto=format&fit=crop&w=600&q=80" alt="Deep turquoise ocean water rippling in sunlight">
+            <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=600&q=80" alt="Gentle ocean surf under a clear blue sky">
+        </div>
 
         <div class="info-grid">
             <div class="card-box">
-                <h3>Current Focus</h3>
-                <p>Mastering core data structures, algorithms, and advanced mathematics while serving as a university lab monitor.</p>
+                <h3>Academic Focus</h3>
+                <p>Building a strong foundation in microeconomics, consumer psychology, and integrated marketing communications.</p>
             </div>
             <div class="card-box">
                 <h3>Get in Touch</h3>
-                <p>You can reach me directly via email at <a href="mailto:sgothard@bju.edu">sgothard@bju.edu</a> for academic inquiries or networking.</p>
+                <p>You can reach me directly via email at <a jdepa760@students.bju.edu>jdepace@bju.edu</a> for academic inquiries, networking, or professional opportunities.</p>
             </div>
         </div>
 
         <footer>
-            <p>&copy; 2026 Sarah Gothard. Built with responsive light and dark mode support.</p>
+            <p>&copy; 2026 Joy DePace. Built with responsive light and dark mode support.</p>
         </footer>
     </div>
 </body>
